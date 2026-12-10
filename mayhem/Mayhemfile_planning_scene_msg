@@ -1,0 +1,11 @@
+project: savantenvs/moveit2
+target: planning_scene_msg
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/planning_scene_msg/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_planning_scene_msg
+    libfuzzer: true
+    timeout: 5

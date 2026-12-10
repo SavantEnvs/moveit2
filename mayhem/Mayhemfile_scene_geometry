@@ -1,0 +1,11 @@
+project: savantenvs/moveit2
+target: scene_geometry
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/scene_geometry/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_scene_geometry
+    libfuzzer: true
+    timeout: 5

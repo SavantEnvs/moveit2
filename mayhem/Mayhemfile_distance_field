@@ -1,0 +1,11 @@
+project: savantenvs/moveit2
+target: distance_field
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/distance_field/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_distance_field
+    libfuzzer: true
+    timeout: 5

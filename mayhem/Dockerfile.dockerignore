@@ -1,0 +1,4 @@
+# BuildKit override of upstream's root .dockerignore (which drops everything but package.xml files):
+# the commit image needs the FULL repo, including .git history.
+mayhem/build-fuzz/
+**/*.o
